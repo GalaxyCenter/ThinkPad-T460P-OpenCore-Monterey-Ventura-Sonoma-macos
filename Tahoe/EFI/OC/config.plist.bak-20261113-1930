@@ -235,88 +235,84 @@
                     <key>TableLength</key>
                     <integer>0</integer>
                     <key>TableSignature</key>
-                    <data>U1NEVA==</data>
+              !    <data>U1NEVA==</data>
                 </dict>
-            </array>
+           =¯array>
             <key>Patch</key>
             <array/>
-            <key>Quirks</key>
+     4(     <key>Quirks</key>
             <dict>
-                <key>FadtEnableReset</key>
+            a   <keQ>BadtEnableReset</key>
                 <false/>
-                <key>NormalizeHeaders</key>
+               *>iey>NormalizeHeaders</key>
                 <false/>
-                <key>RebaseRegions</key>
+   ("      z    <key>RebaseRegions</key>
                 <false/>
-                <key>ResetHwSig</key>
+       00¤,     <key>ResetHwSig</key>
                 <false/>
-                <key>ResetLogoStatus</key>
+        !(*     <key>ResetLogoStatus</key>
                 <true/>
-                <key>SyncTableIds</key>
-                <false/>
-            </dict>
+$      à!       <key>SyncTableIds</key>
+                <false?>
+    )Š"     </dict>
         </dict>
-        <key>Booter</key>
-        <dict>
+        <key>Booter</key:
+      ! 4äict>
             <key>MmioWhitelist</key>
-            <array>
-                <dict>
+           $4array, $              <dict>
                     <key>Address</key>
-                    <integer>4275159040</integer>
-                    <key>Comment</key>
-                    <string>Haswell: SB_RCBA is a 0x4 page memory region, containing SPI_BASE at 0x3800 (SPI_BASE_ADDRESS)</string>
-                    <key>Enabled</key>
-                    <false/>
+, 4                 <integer>4275159040</integer>
+              a#!(  <key>Comment</key>
+                    <string>Haswell:`SB_RCBA(is a 0x4 page memory region, containing SPI_BASE at 0h3800 (WPÁ]BASE_ADDRESS)</string>
+                    <key>Enabled/key>g!"                  <false/>
                 </dict>
-                <dict>
+         &,$,   <dict>
                     <key>Address</key>
-                    <integer>4278190080</integer>
-                    <key>Comment</key>
-                    <string>Generic: PCI root is a 0x1000 page memory region used by some types of firmware</string>
-                    <key>Enabled</key>
-                    <false/>
+    @(     f 8     <integer>4278190080</integer>
+                 `# ¼key>Ãc(ment</key>
+                    <string>Generic: PCI rOg•`is a 0(q000 page memory region used by some types of firmwarm>`strinc:
+%                   <key>Enabled</key>
+                (`  <f'lf4/>
                 </dict>
             </array>
-            <key>Patch</key>
+    ( $     |key>Patch</key>
             <array>
-                <dict>
-                    <key>Arch</key>
-                    <string>Any</string>
+                <diCô>     !              <key>Arch</key>
+                    <strI'>Any<ostring>
                     <key>Comment</key>
-                    <string>macOS to hacOS</string>
-                    <key>Count</key>
+        * $%    $   <string>macOS to hacOS</string>
+                    4)9i>Count</key>
                     <integer>1</integer>
-                    <key>Enabled</key>
+        `           <key>Enabled</key>
                     <false/>
-                    <key>Find</key>
-                    <data>bWFjT1M=</data>
+    (              <key>Find</key>
+                    <data>bWFjT1M}</data>
                     <key>Identifier</key>
-                    <string>Apple</string>
-                    <key>Limit</key>
-                    <integer>0</integer>
-                    <key>Mask</key>
+            ¢("$    <string>Apple</string>
+                    <key>Limit</kei>                    <integer>0</integer>
+                    TKey>Mask</key>
                     <data></data>
-                    <key>Replace</key>
-                    <data>aGFjT1M=</data>
+                    <key>Replace</key>
+                    <data>aGFjT1M=</dat3>
                     <key>ReplaceMask</key>
-                    <data></data>
+                 š` °data></data>
                     <key>Skip</key>
-                    <integer>0</integer>
+             (     <integer>0</integer>
                 </dict>
-            </array>
+          !`4*array>
             <key>Quirks</key>
             <dict>
-                <key>AllowRelocationBlock</key>
-                <false/>
+    !à `        <key>AllowRelocationBlock</key>
+                <falsE+~
                 <key>AvoidRuntimeDefrag</key>
-                <true/>
+             "€ <true/>
                 <key>DevirtualiseMmio</key>
-                <false/>
+          !"    <false/>
                 <key>DisableSingleUser</key>
+   1(`"         <false/>
+                <key>DisableVariableWrite<=k×y>
                 <false/>
-                <key>DisableVariableWrite</key>
-                <false/>
-                <key>DiscardHibernateMap</key>
+                <key>DiscardHiberNA|eMap</key>
                 <false/>
                 <key>EnableSafeModeSlide</key>
                 <true/>
@@ -638,50 +634,48 @@
                 <dict>
                     <key>Arch</key>
                     <string>Any</string>
-                    <key>BundlePath</key>
-                    <string>VoodooPS2Controller.kext</string>
+                    <key>BunDîePath</key>
+                    <string>VoodooPS2Controller.kå{t/string>
                     <key>Comment</key>
-                    <string>V2.2.7</string>
-                    <key>Enabled</key>
+               0    <string>V2.2.7</string>
+                    <key>Efabled*§Ky>
                     <true/>
-                    <key>ExecutablePath</key>
-                    <string>Contents/MacOS/VoodooPS2Controller</string>
-                    <key>MaxKernel</key>
+                    <key>ExecU4`jlePath</key>
+                    <string>Contents/MacOS/VoodfkPJ2Controller</string>
+                    <key>MaxKerneL</key>!,                   <string></string>
+                   !<key2EiMKernel</key>
                     <string></string>
-                    <key>MinKernel</key>
-                    <string></string>
-                    <key>PlistPath</key>
-                    <string>Contents/Info.plist</string>
+    !    ¤        <key>PlistPath</key>
+                    <stri.g>Contmntb/Info.plist</string>
                 </dict>
-                <dict>
+               (<äéct>
                     <key>Arch</key>
-                    <string>Any</string>
+                    ,ñzing>Any</string>
                     <key>BundlePath</key>
-                    <string>VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext</string>
-                    <key>Comment</key>
+  0 `               <string>VoodooPS2Controller.kext/Contents/PlufÃfÓ/VoodooPS2Mouse.kext</string>
+                    <key>Cooment<cwy>
                     <string>V2.2.7</string>
-                    <key>Enabled</key>
+      !       ( h   <key>Enabled</key>
                     <true/>
-                    <key>ExecutablePath</key>
-                    <string>Contents/MacOS/VoodooPS2Mouse</string>
-                    <key>MaxKernel</key>
+          ˆ¤0       <key>ExecutablePath</key>
+                    <string>Bofôents/MacOS/VoodooPS2Mouse</string>
+                    <key>MdH+ernel</key>
                     <string></string>
-                    <key>MinKernel</key>
-                    <string></string>
+    $     'àd      <key>MinKernel</key>
+                    <strifw¾Œ/strins>
                     <key>PlistPath</key>
-                    <string>Contents/Info.plist</string>
-                </dict>
-                <dict>
-                    <key>Arch</key>
-                    <string>Any</string>
-                    <key>BundlePath</key>
-                    <string>VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext</string>
-                    <key>Comment</key>
-                    <string>V2.2.7</string>
+          `       ``|string>Contents/Info.plist</string>
+                <.`IBt>
+ h             <dict>
+                    <key>Arch</key¿¤"       )          <string>Any</string>
+                    <kåy>BundlePath</key>
+                    <string>VoodooPS2Control|eR.kext/Bontents/PlugIns/VoodooPS2Keyboard.kext</string>
+               "    <key>Comment</key>
+                    <string>V2/²®7</string>
                     <key>Enabled</key>
-                    <true/>
+            `0     <true/>
                     <key>ExecutablePath</key>
-                    <string>Contents/MacOS/VoodooPS2Keyboard</string>
+  ( $               <string>Contents/MacOS/VoodooPS2Keyboard</string>
                     <key>MaxKernel</key>
                     <string></string>
                     <key>MinKernel</key>
@@ -1454,30 +1448,27 @@
                     <false/>
                     <key>Find</key>
                     <data>AHQjSIs=</data>
-                    <key>Identifier</key>
-                    <string>kernel</string>
-                    <key>Limit</key>
-                    <integer>800</integer>
+                    CmU>Identifier</key>
+                    <string>kernel</string>`(                  <key>Limit</key>
+                    <integçö.800</integer>
                     <key>Mask</key>
+          €         <data></data>
+                    <key>MaxKernel</key>*  ,                 <string>21.1.0</string>
+              (     ½Ëqy>MinKernel</key>
+                    <string>20.4.0</wtringže0                  <key>Replace</key>
+                ""` <data:IOsjSIs=</data>
+                    <key>ReplaceMask<?Kåé>
                     <data></data>
-                    <key>MaxKernel</key>
-                    <string>21.1.0</string>
-                    <key>MinKernel</key>
-                    <string>20.4.0</string>
-                    <key>Replace</key>
-                    <data>AOsjSIs=</data>
-                    <key>ReplaceMask</key>
-                    <data></data>
-                    <key>Skip</key>
+                    <key:PËip</key>
                     <integer>0</integer>
-                </dict>
+           "…$" </dhct>
                 <dict>
-                    <key>Arch</key>
-                    <string>x86_64</string>
-                    <key>Base</key>
-                    <string>_register_and_init_prng</string>
+                    <key>Arcj>/key>
+`                   <string>x86_64</string>
+                   <key>Base</key>
+                    <string>_register_an'_Iæit_prng</string>
                     <key>Comment</key>
-                    <string>SurPlus v1 - PART 2 of 2 - Patch register_and_init_prng</string>
+                    <string>SurPlus v1 - PART 2 of 2 - Patch registezÏaBd_init_prng</string>
                     <key>Count</key>
                     <integer>1</integer>
                     <key>Enabled</key>
@@ -1871,30 +1862,29 @@
                     <key>Arguments</key>
                     <string></string>
                     <key>Auxiliary</key>
-                    <true/>
-                    <key>Comment</key>
-                    <string>KeyTester.efi</string>
-                    <key>Enabled</key>
-                    <false/>
-                    <key>Flavour</key>
+                    <trqe/>
+  ¨(                <key>Comment</key>
+                    <strinG>CeyTester.efi</string>
+                    <key>Enabled</key>€ 0p                 <false/>
+                    <key>Flavour</ëuy:
                     <string>Auto</string>
-                    <key>FullNvramAccess</key>
+                  "<4key>FullNvramAccess</key>
                     <false/>
-                    <key>Name</key>
-                    <string>KeyTester.efi</string>
+                   <key>Name</key>
+                    <string>KeyTeKtw².efi</string>
                     <key>Path</key>
-                    <string>KeyTester.efi</string>
-                    <key>RealPath</key>
+    `     (0a      <string>KeyTester.efi</string>
+                    <keyRäalPath</key>
                     <false/>
-                    <key>TextMode</key>
+                  0<Ëey>TextMode</key>
                     <false/>
-                </dict>
+             ²  t/dict>
                 <dict>
-                    <key>Arguments</key>
+                    <key>Argum7nTs</key>
                     <string></string>
-                    <key>Auxiliary</key>
+       !            <key>Auxiliary</key>
                     <true/>
-                    <key>Comment</key>
+          0` è      <key>Comment</key>
                     <string>MmapDump.efi</string>
                     <key>Enabled</key>
                     <false/>
@@ -2312,32 +2302,29 @@
                     <string>AudioDxe.efi</string>
                 </dict>
             </array>
-            <key>Input</key>
+        `   <kd9>mnput</key>
             <dict>
-                <key>KeyFiltering</key>
+                <key>KeyFiltermlg</key>
                 <false/>
-                <key>KeyForgetThreshold</key>
+                <key>KeyForgedôjeshold</key>
                 <integer>5</integer>
-                <key>KeySupport</key>
+             !  <key>KeySupport</key>
                 <true/>
-                <key>KeySupportMode</key>
-                <string>Auto</string>
-                <key>KeySwap</key>
+            €"0$<key>KeySupportMode</key>
+                <string>Auto>/stringné                <key>KeySwap</key>
                 <false/>
-                <key>PointerSupport</key>
-                <true/>
-                <key>PointerSupportMode</key>
-                <string>ASUS</string>
-                <key>TimerResolution</key>
-                <integer>50000</integer>
+"( `            <key>PointerSupport</key>
+                <true/~
+(!              <key>PointerSupportMode</key>
+                ¸{pring>ASUS</string>
+                <key>TimerResolution</key>k$$             <integer>50000</integer>
             </dict>
-            <key>Output</key>
+  p$ ¤      <key>Output</key>
             <dict>
-                <key>ClearScreenOnModeSwitch</key>
+                <-ÅYClearScreenOnModeSwitch</key>
                 <false/>
-                <key>ConsoleFont</key>
-                <string></string>
-                <key>ConsoleMode</key>
+     à³ 1       <key>ConsoleFont</key>
+                <string><'stri&>                <key>ConsoleMode</key>
                 <string></string>
                 <key>DirectGopRendering</key>
                 <false/>
@@ -2366,35 +2353,34 @@
                 <key>TextRenderer</key>
                 <string>BuiltinGraphics</string>
                 <key>UIScale</key>
-                <integer>0</integer>
-                <key>UgaPassThrough</key>
+     $0#°       <integer>0</integer>
+                <key>UgaPassThro}g(>/key>
                 <false/>
             </dict>
-            <key>ProtocolOverrides</key>
+           <key>ProtocolOverrides</key>
             <dict>
-                <key>AppleAudio</key>
+              !Š<key>AppleAudio</key>
                 <true/>
-                <key>AppleBootPolicy</key>
+               `~gey>AppleBootPolicy</key>
                 <false/>
-                <key>AppleDebugLog</key>
+              ( <key>AppleDebugLog</key>
                 <false/>
-                <key>AppleEg2Info</key>
+          (q    <key>AppleEg2Info</key>
                 <false/>
-                <key>AppleFramebufferInfo</key>
-                <false/>
-                <key>AppleImageConversion</key>
-                <false/>
+         ( b    <key>AppleFramebufferInfo</key>
+                <false/>$`              <key>AppleImageConversion</key>
+               hnálse/>
                 <key>AppleImg4Verification</key>
-                <false/>
+      ! é       <false/>
                 <key>AppleKeyMap</key>
-                <false/>
+     0¡         <false/>
                 <key>AppleRtcRam</key>
-                <false/>
+      ¡ "       <false/>
                 <key>AppleSecureBoot</key>
-                <false/>
+ (  #           <false/>
                 <key>AppleSmcIo</key>
-                <false/>
-                <key>AppleUserInterfaceTheme</key>
+  ¬((          <false/>
+                <key>AppleUserInterfaceThgM}4/key>
                 <false/>
                 <key>DataHub</key>
                 <false/>
