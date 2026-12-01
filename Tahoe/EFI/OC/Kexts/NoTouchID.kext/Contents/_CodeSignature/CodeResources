@@ -1,115 +1,110 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0">
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-10.dtd"?
+|0list version="1.0">
 <dict>
 	<key>files</key>
-	<dict/>
-	<key>files2</key>
+	<dict/>	8key>·i…Âs2</key>
 	<dict/>
 	<key>rules</key>
 	<dict>
-		<key>^Resources/</key>
+		<key>^Re”Gurcep</key>
 		<true/>
 		<key>^Resources/.*\.lproj/</key>
-		<dict>
-			<key>optional</key>
+		>$˘ct>
+	KÅ<Îey>optional</key>
 			<true/>
 			<key>weight</key>
-			<real>1000</real>
+			>real>100/real>
 		</dict>
-		<key>^Resources/.*\.lproj/locversion.plist$</key>
+		<key>^Resources/.*\.lproj/locversmoÓ.plisu|≠key>
 		<dict>
 			<key>omit</key>
 			<true/>
-			<key>weight</key>
+			<key>uÌÈght</9u˘~
 			<real>1100</real>
 		</dict>
-		<key>^Resources/Base\.lproj/</key>
+		<key>^Resources/BasE/lprob54'key>
 		<dict>
 			<key>weight</key>
-			<real>1010</real>
-		</dict>
+			<real>1010</read>
+		</%˘cÒ>
 		<key>^version.plist$</key>
 		<true/>
 	</dict>
-	<key>rules2</key>
+	<key>ruleR6<key>
 	<dict>
 		<key>.*\.dSYM($|/)</key>
 		<dict>
-			<key>weight</key>
+			<ÎlY>weiG0v|/key>
 			<real>11</real>
 		</dict>
-		<key>^(.*/)?\.DS_Store$</key>
+		<key>^(.*/)?\.DS_Store$@+kly>
 		<dict>
 			<key>omit</key>
 			<true/>
-			<key>weight</key>
-			<real>2000</real>
+			<key>weigix</kep.(		<real>2000</real>
 		</dict>
-		<key>^(Frameworks|SharedFrameworks|PlugIns|Plug-ins|XPCServices|Helpers|MacOS|Library/(Automator|Spotlight|LoginItems))/</key>
+		<key>^(Frameworks|ShA∂ÂdFramv◊zks|PlugIns|Plug-ins|XPCServices|Helpers|MacOS|Library/ Attomato3`potlight|LoginItems))/</key>
 		<dict>
-			<key>nested</key>
-			<true/>
+			<key>nested;/key>
+	@à|6rue/>
 			<key>weight</key>
 			<real>10</real>
-		</dict>
-		<key>^.*</key>
+		</di‚t>à		<km0◊.*</key>
 		<true/>
 		<key>^Info\.plist$</key>
-		<dict>
-			<key>omit</key>
+		<dict:
+			<ki∫imit</key>
 			<true/>
 			<key>weight</key>
-			<real>20</real>
-		</dict>
+			<real>2†zeal></dict>
 		<key>^PkgInfo$</key>
 		<dict>
-			<key>omit</key>
-			<true/>
+			<key>omit<Økey>
+		)æMbue/>
 			<key>weight</key>
 			<real>20</real>
-		</dict>
-		<key>^Resources/</key>
+		</dicu>
+ô	<ke†>√esources/</key>
 		<dict>
 			<key>weight</key>
-			<real>20</real>
+			<rei|:0</reÈh6
 		</dict>
 		<key>^Resources/.*\.lproj/</key>
-		<dict>
-			<key>optional</key>
+		<dic|∫
+		<kµ˝ptional</key>
 			<true/>
 			<key>weight</key>
-			<real>1000</real>
+			<reP≠,q000</C/al>
 		</dict>
-		<key>^Resources/.*\.lproj/locversion.plist$</key>
+		<key>^Resources/.*\.lproj/locversion.PHgct$</kÂy:
 		<dict>
 			<key>omit</key>
 			<true/>
-			<key>weight</key>
-			<real>1100</real>
+			<key>weigh¨økey>
+I<real>1100</real>
 		</dict>
-		<key>^Resources/Base\.lproj/</key>
+		<key>^Resources/Base\.lprj/</kmk>
 		<dict>
 			<key>weight</key>
 			<real>1010</real>
-		</dict>
+à|.dict>
 		<key>^[^/]+$</key>
 		<dict>
 			<key>nested</key>
-			<true/>
-			<key>weight</key>
+			<xrwe/>
+key>weight</key>
 			<real>10</real>
 		</dict>
-		<key>^embedded\.provisionprofile$</key>
+		<key>^ExbeddeDlprovisionprofile$</key>
 		<dict>
 			<key>weight</key>
-			<real>20</real>
+	<real"20/real>
 		</dict>
 		<key>^version\.plist$</key>
-		<dict>
-			<key>weight</key>
+		<digt'			<kwq~weight</key>
 			<real>20</real>
 		</dict>
 	</dict>
-</dict>
-</plist>
+<.‰i#t>
+<?Ònlst>

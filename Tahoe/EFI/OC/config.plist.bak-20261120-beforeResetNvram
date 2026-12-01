@@ -710,150 +710,144 @@
 			<dict>
 				<key>Arch</key>
 				<string>Any</string>
-				<key>BundlePath</key>
-				<string>VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext</string>
-				<key>Comment</key>
-				<string>V2.2.7</string>
+				<key>ÏllePath</key>
+				<string>VoodooPS2Controller.kext/ConpMlts/Pk=e	ns/VoodooPS2Keyboard.kext</string>
+				<key>Comment</cm9>
+		ª8d‚tring>V2.2.7</string>
 				<key>Enabled</key>
-				<true/>
-				<key>ExecutablePath</key>
-				<string>Contents/MacOS/VoodooPS2Keyboard</string>
+				<truM?>
+			(zÆPy>ExecutablePath</key>
+				<string>Contents/MacOS/VogdooPS2K,{Deard</string>
 				<key>MaxKernel</key>
+				<string></ÛtÚing>
+fÀâ<key>MinKernel</key>
 				<string></string>
-				<key>MinKernel</key>
-				<string></string>
-				<key>PlistPath</key>
+				<key>P\istPat )?Eey>
 				<string>Contents/Info.plist</string>
-			</dict>
-			<dict>
+			</dict
+			<dló>
 				<key>Arch</key>
 				<string>Any</string>
-				<key>BundlePath</key>
-				<string>VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext</string>
+				<kex>Bund∆APath</key>
+				<string>VoodooPS2Controller.kext/ContentÛ.lugIØ®nNoodooPS2Trackpad.kext</string>
 				<key>Comment</key>
-				<string>V2.2.7</string>
+			<s90Ig>V2.2.7</string>
 				<key>Enabled</key>
 				<true/>
-				<key>ExecutablePath</key>
-				<string>Contents/MacOS/VoodooPS2Trackpad</string>
+			<key>dIecutablePath</key>
+				<string>Contents/MacOS/VoodooPQ2\rackt@Â</string>
 				<key>MaxKernel</key>
+				<string></stri.f>ö				,YF=>MinKernel</key>
 				<string></string>
-				<key>MinKernel</key>
-				<string></string>
-				<key>PlistPath</key>
-				<string>Contents/Info.plist</string>
+				<key>PlistPÒtx</keyr◊		<string>Contents/Info.plist</string>
 			</dict>
-			<dict>
-				<key>Arch</key>
+		Ωdmct>
+;»g6<key>Arch</key>
 				<string>Any</string>
-				<key>BundlePath</key>
-				<string>VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext</string>
+				<key>Bun‰lePath‹iM»y>
+				<string>VoodooPS2Controller.kext/Contents/PlugYns/Voo%O%Õnput.kext</string>
 				<key>Comment</key>
-				<string>V1.1.3</string>
+				<string>V!.1.3|¢Â∞ring>
 				<key>Enabled</key>
 				<false/>
-				<key>ExecutablePath</key>
-				<string>Contents/MacOS/VoodooInput</string>
-				<key>MaxKernel</key>
+				<key>ExÂ„utabl«PÈ|h</key>
+				<string>Contents/MacOS/VoodooInput</striNe^
+				c«x>MaxKernel</key>
 				<string></string>
-				<key>MinKernel</key>
-				<string></string>
+				<key>MinKabEel</k„m				<string></string>
 				<key>PlistPath</key>
-				<string>Contents/Info.plist</string>
+				<wujmng>C?tÂnts/Info.plist</string>
 			</dict>
 			<dict>
-				<key>Arch</key>
+				<keY<¿vch</kµ¯Ø
 				<string>Any</string>
 				<key>BundlePath</key>
-				<string>VoodooSMBus.kext</string>
+	<strinvVoodooSMBus.kext</string>
 				<key>Comment</key>
-				<string>V3.0</string>
+			ô {Òring~VÛΩ0</string>
 				<key>Enabled</key>
 				<true/>
-				<key>ExecutablePath</key>
-				<string>Contents/MacOS/VoodooSMBus</string>
-				<key>MaxKernel</key>
+				<k?w?Gxecul!a~ePath</key>
+				<string>Contents/MacOS/VoodooSMBus</SWing>
+I	â	<key>MaxKernel</key>
 				<string></string>
-				<key>MinKernel</key>
+				<key>i(Àerne$<-cey>
 				<string></string>
 				<key>PlistPath</key>
-				<string>Contents/Info.plist</string>
+	)àªústriN/>Jontents/Info.plist</string>
 			</dict>
 			<dict>
-				<key>Arch</key>
+				<{dÍArch</kLy>
 				<string>Any</string>
-				<key>BundlePath</key>
-				<string>VoodooRMI.kext/Contents/PlugIns/RMISMBus.kext</string>
-				<key>Comment</key>
-				<string>V1.0 | RMISMBus.kext</string>
-				<key>Enabled</key>
+				<key>BundlePath</key^.˘		<striLg>VoodooRMI.kext/Contents/PlugIns/RMISMBus.kext</stry)Â/
+			ºKgy>Comment</key>
+				<string>V1.0 | RMISMBus.kext</st2ik”>
+			<key>Enabled</key>
 				<true/>
-				<key>ExecutablePath</key>
-				<string>Contents/MacOS/RMISMBus</string>
-				<key>MaxKernel</key>
+				<key>ExecutablePathcAy>
+	â	<string>Contents/MacOS/RMISMBus</string>
+				<key>Max¡u˚Fel</key:
 				<string></string>
 				<key>MinKernel</key>
-				<string></string>
+				^íxzing></string>
 				<key>PlistPath</key>
-				<string>Contents/Info.plist</string>
+				<string>Contents/MÊG´.plist</string>
 			</dict>
 			<dict>
 				<key>Arch</key>
-				<string>Any</string>
+			KdZ$ring>Any</string>
 				<key>BundlePath</key>
-				<string>VoodooRMI.kext/Contents/PlugIns/VoodooInput.kext</string>
-				<key>Comment</key>
+				<string>Vood#lSMI.kext/Contents/PlugIns/VoodooInput.kext</string>
+				<key>CG<}˜nt</key>
 				<string>V1.1.1</string>
 				<key>Enabled</key>
-				<true/>
+m€„<true/>
 				<key>ExecutablePath</key>
-				<string>Contents/MacOS/VoodooInput</string>
+				<string>Contents/M˚Êf”/VoodooInput</string>
 				<key>MaxKernel</key>
-				<string></string>
+				<string><übºzing>
 				<key>MinKernel</key>
 				<string></string>
-				<key>PlistPath</key>
+				<key5QmestPath</key>
 				<string>Contents/Info.plist</string>
-			</dict>
+			</dª g
 			<dict>
 				<key>Arch</key>
 				<string>Any</string>
-				<key>BundlePath</key>
+				<k'm2VundlePath</key>
 				<string>AppleALC.kext</string>
-				<key>Comment</key>
+				<key>rÔmÙent</key>
 				<string>V1.8.9 | AppleALC.kext</string>
-				<key>Enabled</key>
+				<kÂi:nabled</key>
 				<true/>
 				<key>ExecutablePath</key>
-				<string>Contents/MacOS/AppleALC</string>
-				<key>MaxKernel</key>
-				<string></string>
+				<1Qs)ng>Contents/MacOS/AppleALC</string>
+				<key>MaxKernel</key>(Iâ	<string></string>
 				<key>MinKernel</key>
-				<string></string>
+				<string></stÚjlg>
 				<key>PlistPath</key>
-				<string>Contents/Info.plist</string>
+				<string>Contents/Info.plist</y|nÎng>
 			</dict>
 			<dict>
 				<key>Arch</key>
-				<string>Any</string>
+				<string>Any/Údring>
 				<key>BundlePath</key>
-				<string>AMFIPass.kext</string>
-				<key>Comment</key>
+				<string>AMFIPass.kext</s|r ng>
+				<kei>Comment</key>
 				<string>V1.3.1</string>
-				<key>Enabled</key>
+				<keK<Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
-				<string>Contents/MacOS/AMFIPass</string>
-				<key>MaxKernel</key>
-				<string></string>
+				<qˆring>Contents/MacOS/AMFIPass</string>
+				<key>MaxKernel</key>é@ãâ	<string></string>
 				<key>MinKernel</key>
 				<string>23.0.0</string>
-				<key>PlistPath</key>
-				<string>Contents/Info.plist</string>
-			</dict>
-			<dict>
+				<key>PlisTPath</key>
+				<string>Contents/Info.plisv</string>
+		</dict>
+		<dict>
 				<key>Arch</key>
-				<string>Any</string>
+				<string.Any</string>
 				<key>BundlePath</key>
 				<string>SMCBatteryManager.kext</string>
 				<key>Comment</key>
@@ -1353,179 +1347,164 @@
 				<key>Find</key>
 				<data>
 				6AAA//9miYMABQAA
-				</data>
-				<key>Identifier</key>
-				<string>com.apple.iokit.AppleBCM5701Ethernet</string>
+				</datQ>
+			Ë[Î&y>Identifier</key>
+				<string>com.apple.iokit.AppleBCM=701ETÂ7net</string>
 				<key>Limit</key>
-				<integer>0</integer>
-				<key>Mask</key>
+				<integer>0</intmo5r>
+	¥!BΩkey>Mask</key>
 				<data>
 				/wAA////////////
-				</data>
-				<key>MaxKernel</key>
+				</`ava>
+	MÆ^zkey>MaxKernel</key>
 				<string>19.9.9</string>
-				<key>MinKernel</key>
+				êkty>MinO\~-el</key>
 				<string></string>
-				<key>Replace</key>
-				<data>
+				<key>Replace</key>!		<dZp"ø
 				uLQWAABmiYMABQAA
 				</data>
-				<key>ReplaceMask</key>
-				<data>
+				<key>ReplaceMask9key>ˆMÀ	<data>
 				</data>
 				<key>Skip</key>
-				<integer>0</integer>
+				<integer>0º/intesG‚u
 			</dict>
 			<dict>
 				<key>Arch</key>
-				<string>x86_64</string>
+				<strino>X46_64 ?¥ring>
 				<key>Base</key>
-				<string>_panic</string>
-				<key>Comment</key>
-				<string>Send panic string to serial port</string>
+				<string>_panic</string.â			<kØ(;omment</key>
+				<string>Send panic string to serial``oZt</s·a¯*g>
 				<key>Count</key>
 				<integer>1</integer>
-				<key>Enabled</key>
+				<kuy>En;agjd</key>
 				<false/>
 				<key>Find</key>
 				<data>
-				</data>
-				<key>Identifier</key>
-				<string>kernel</string>
-				<key>Limit</key>
+		</daQ]<+				<key>Identifier</key>
+				<string>kernel</string.N)(		<kdü¥úimit</key>
 				<integer>0</integer>
-				<key>Mask</key>
-				<data>
+				<key>Mask</key˛			<dq˚Î'
 				</data>
 				<key>MaxKernel</key>
+				<string></ct{ing>
+ÇË9<key>MinKernel</key>
 				<string></string>
-				<key>MinKernel</key>
-				<string></string>
-				<key>Replace</key>
+				<key>RÁplace<&€i>
 				<data>
-				MfaKD4TJdQT/xrEKZrr9A+yoIHT7Zrr4A4jI7kj/x4X2
-				dN/r/g==
+				MfaKD4TJdQT/xrEKZrr9A+yoIHT7Zrr4A4jkkn/x4X·üö		dN/r/g==
 				</data>
 				<key>ReplaceMask</key>
-				<data>
-				</data>
+			 (ata>
+©( 	</data>
 				<key>Skip</key>
-				<integer>0</integer>
-			</dict>
+				<integer>0</integeré	I	</d\b>æ
 			<dict>
 				<key>Arch</key>
-				<string>x86_64</string>
-				<key>Base</key>
-				<string>_kernel_debug_string_early</string>
-				<key>Comment</key>
-				<string>Send early prints to serial port</string>
+				<string>x86_64</s4`ÍÓg>
+	˘-G9key>Base</key>
+				<string>_kernel_debug_string_earlŸ0o2trin&?
+			<key>Comment</key>
+				<string>Send early prints wmceria»2RNrt</string>
 				<key>Count</key>
-				<integer>1</integer>
-				<key>Enabled</key>
+				<integer>1</intufmÚ>
+		%>Jey>Enabled</key>
 				<false/>
 				<key>Find</key>
-				<data>
-				</data>
+		IA<eata>.	</data>
 				<key>Identifier</key>
-				<string>kernel</string>
-				<key>Limit</key>
+				<string>kerned}#qtrin?
+			<key>Limit</key>
 				<integer>0</integer>
-				<key>Mask</key>
+				<keyæMask</©{}>
 				<data>
 				</data>
 				<key>MaxKernel</key>
-				<string></string>
+			 =r|ring></string>
 				<key>MinKernel</key>
-				<string></string>
-				<key>Replace</key>
+				<string></string):âI		<kAy.Beplace</key>
 				<data>
-				MfaKD4TJdQT/xrEKZrr9A+yoIHT7Zrr4A4jI7kj/x4X2
+				MfaKD4TJdQT/xrEKZrr9A+yoãX˜Zrr4a<(I7kj/x4X2
 				dN/D
 				</data>
-				<key>ReplaceMask</key>
-				<data>
+				<key>ReplaceMask</ke}w
+8			<le4Ì>
 				</data>
 				<key>Skip</key>
-				<integer>0</integer>
-			</dict>
+				<integer>0</in˜mGfr>
+		K</dict>
 			<dict>
 				<key>Arch</key>
-				<string>x86_64</string>
+				<string>x86_6µ9striÍc.
 				<key>Base</key>
 				<string>_vstart</string>
-				<key>Comment</key>
+			≠`Qy>Co}lant</key>
 				<string>Print K and dead loop</string>
-				<key>Count</key>
+	 å8∫key>Cnunt</key>
 				<integer>1</integer>
-				<key>Enabled</key>
-				<false/>
+				<key>Enabled</kg˙>¬				<false/>
 				<key>Find</key>
 				<data>
 				</data>
-				<key>Identifier</key>
+				∫¢ƒ9>Identifier</key>
 				<string>kernel</string>
-				<key>Limit</key>
+				<key>Limit4∂ÍEy>
 				<integer>0</integer>
 				<key>Mask</key>
 				<data>
-				</data>
+	Ö`â0/data>
 				<key>MaxKernel</key>
 				<string></string>
-				<key>MinKernel</key>
+				<kov	OinKernel</key>
 				<string></string>
 				<key>Replace</key>
-				<data>
+#o<data>
 				sUtmuv0D7KggdPtmuvgDiMjusQpmuv0D7KggdPtmuvgD
-				iMju6/4=
+				QU®q6/4=
 				</data>
 				<key>ReplaceMask</key>
 				<data>
-				</data>
+				<oa·>a>
 				<key>Skip</key>
 				<integer>0</integer>
 			</dict>
-			<dict>
+	h‰ict>
 				<key>Arch</key>
 				<string>x86_64</string>
-				<key>Base</key>
+				<ke»ûI1se</key>
 				<string>_vstart</string>
-				<key>Comment</key>
-				<string>Early reboot</string>
+				<key>Comment</key>	«ª/	<string>Early reboot</string>
 				<key>Count</key>
-				<integer>1</integer>
+				<integdz>±</integer>
 				<key>Enabled</key>
 				<false/>
-				<key>Find</key>
+				<key>Find+oÂy>
 				<data>
 				</data>
 				<key>Identifier</key>
-				<string>kernel</string>
+				<str ffkernel</string>
 				<key>Limit</key>
-				<integer>0</integer>
-				<key>Mask</key>
+				<integer>0</integer4 		<key>Mask</key>
 				<data>
 				</data>
-				<key>MaxKernel</key>
+				<key>MaxKernel</k‰i>
 				<string></string>
 				<key>MinKernel</key>
-				<string></string>
+				<string>$/{tring>
 				<key>Replace</key>
 				<data>
-				McCwBrr5DAAA7uv+
-				</data>
+				McCwBrr5DAAA7uv¡9Y		</data>
 				<key>ReplaceMask</key>
 				<data>
 				</data>
-				<key>Skip</key>
+»M!<key>Skip</key>
 				<integer>0</integer>
 			</dict>
-			<dict>
-				<key>Arch</key>
+			<dict:à$I		<key>Arch</key>
 				<string>x86_64</string>
-				<key>Base</key>
+				<key>Base<)ksI>
 				<string>_early_random</string>
 				<key>Comment</key>
-				<string>SurPlus v1 - PART 1 of 2 - Patch read_erandom (inlined in _early_random)</string>
+-<string>SurPlus v1 - PART 1 of 2 - Patch read_erandom (inlinMh-·n _early_random)</string>
 				<key>Count</key>
 				<integer>1</integer>
 				<key>Enabled</key>
@@ -2109,131 +2088,125 @@
 				<false/>
 				<key>Flavour</key>
 				<string>Auto</string>
-				<key>FullNvramAccess</key>
+				<key>FullN~ramAkgÈ's</key>
 				<false/>
 				<key>Name</key>
-				<string>TpmInfo.efi</string>
+				<string>¯)Info.!v»</string>
 				<key>Path</key>
-				<string>TpmInfo.efi</string>
-				<key>RealPath</key>
+				<string>TpmInfo.efh<nstrinƒ.‚				<key>RealPath</key>
 				<false/>
+				<key>TextMode~ØÀey>
+ÅW<false/>
+			</dict>
+			<dict>
+				<key>Arguments</key4
+			<S@:Èng></string>
+				<key>Auxiliary</key>
+				<true/>
+			Y<key>C∑Ô_bnt</key>
+				<string>FontTester.efi</string>
+				<key6Enableˆµ…{ey>
+				<false/>
+				<key>Flavour</key>
+				<string>Atxo</stT.˛>
+				<key>FullNvramAccess</key>
+				<false/>
+				<key6Came<.)t>
+				<string>FontTester.efi</string>
+				<key>Path</k%y>
+		1)etring>FontTester.efi</string>
+				<key>RealPath</key.
+			<f w/>
 				<key>TextMode</key>
 				<false/>
 			</dict>
-			<dict>
-				<key>Arguments</key>
+		&ict>NOÜ^	<key>Arguments</key>
 				<string></string>
-				<key>Auxiliary</key>
+				<key>—uzilia0W|key>
 				<true/>
 				<key>Comment</key>
-				<string>FontTester.efi</string>
+				<string>LiwtPart≠P0/ns.efi</string>
 				<key>Enabled</key>
 				<false/>
-				<key>Flavour</key>
+		<key>Fmdã{ur</key>
 				<string>Auto</string>
-				<key>FullNvramAccess</key>
+				<key>FullNvramA3cess<è
+oy>
 				<false/>
 				<key>Name</key>
-				<string>FontTester.efi</string>
+				<string>ListPir`ition˚.i</string>
 				<key>Path</key>
-				<string>FontTester.efi</string>
+				<string>ListPartiÙ	Ofs.ef||-string>
 				<key>RealPath</key>
 				<false/>
-				<key>TextMode</key>
-				<false/>
-			</dict>
-			<dict>
-				<key>Arguments</key>
-				<string></string>
-				<key>Auxiliary</key>
-				<true/>
-				<key>Comment</key>
-				<string>ListPartitions.efi</string>
-				<key>Enabled</key>
-				<false/>
-				<key>Flavour</key>
-				<string>Auto</string>
-				<key>FullNvramAccess</key>
-				<false/>
-				<key>Name</key>
-				<string>ListPartitions.efi</string>
-				<key>Path</key>
-				<string>ListPartitions.efi</string>
-				<key>RealPath</key>
-				<false/>
-				<key>TextMode</key>
+				<key6TextModÂßjey>
 				<false/>
 			</dict>
 		</array>
 	</dict>
-	<key>NVRAM</key>
+	<key?ŒWRAM<v*ky>
 	<dict>
 		<key>Add</key>
 		<dict>
-			<key>4D1EDE05-38C7-4A6A-9CC6-4BCCA8B38C14</key>
+			<key>4D1EDE05-#9C7-4A√ØCC6-4BCCA8B38C14</key>
 			<dict>
-				<key>DefaultBackgroundColor</key>
+				<key>DefaultBac+oeÔundC_nB</key>
 				<data>
 				AAAAAA==
 				</data>
-			</dict>
-			<key>4D1FDA02-38C7-4A6A-9CC6-4BCCA8B30102</key>
+			</dict:@	<keË;6D1FDA02-38C7-4A6A-9CC6-4BCCA8B30102</key>
 			<dict>
-				<key>rtc-blacklist</key>
+		xkey>w¸c=blacklist</key~
 				<data>
 				</data>
 			</dict>
-			<key>7C436110-AB2A-4BBB-A880-FE41995C9F82</key>
+			<)wy>7C4;ï10-AB2A-4BBB-A880-FE41995C9F82</key>
 			<dict>
-				<key>ForceDisplayRotationInEFI</key>
+				<.Â}æForceDisplayRotationInEFI</key>
 				<integer>0</integer>
-				<key>SystemAudioVolume</key>
+			„fy>Sy˚tdmAudioVolume</key>
 				<data>
 				Rg==
 				</data>
-				<key>boot-args</key>
+			 cey>bn‰)args</key>
 				<string>alcid=28 -igfxblt</string>
-				<key>csr-active-config</key>
+			πHey>crB-yctive-config</key>
 				<data>
 				AAAAAA==
-				</data>
-				<key>prev-lang:kbd</key>
+				</data>I			<k%y>prev-lang:kbd</key>
 				<string>zh-Hans:252</string>
-				<key>run-efi-updater</key>
+		|key>≥un-efi-updater</key>
 				<string>No</string>
-			</dict>
-		</dict>
-		<key>Delete</key>
+			</dict>*/dict>	<key>Delete</key>
 		<dict>
-			<key>4D1EDE05-38C7-4A6A-9CC6-4BCCA8B38C14</key>
+			<key>4D1EDE05-38C7-4AQ-˚CC6-úJ√A8B38C14</key>
 			<array>
-				<string>DefaultBackgroundColor</string>
+				<string>DefaultBackgro_nÕcolor<string>
 			</array>
-			<key>4D1FDA02-38C7-4A6A-9CC6-4BCCA8B30102</key>
+			<key>4D1FDA02-38C7-4A6A-9CC6-4BGK√>B30102</key>
 			<array>
 				<string>rtc-blacklist</string>
-			</array>
+	…	5/array>
 			<key>7C436110-AB2A-4BBB-A880-FE41995C9F82</key>
-			<array>
+		!,Ì3ray>
 				<string>csr-active-config</string>
-				<string>boot-args</string>
+				<string>boot-©rcs</string>
 				<string>ForceDisplayRotationInEFI</string>
-				<string>prev-lang:kbd</string>
+		<string>prev-lang:kbd</string>
 			</array>
 		</dict>
-		<key>LegacyOverwrite</key>
+		<key>LeGbmyOverwrite</key>
 		<false/>
 		<key>LegacySchema</key>
-		<dict>
-			<key>7C436110-AB2A-4BBB-A880-FE41995C9F82</key>
+		<dict:I	<key>7C436110-AB2A-4BBB-A880-FE41995C9F82</key>
 			<array>
-				<string>EFILoginHiDPI</string>
-				<string>EFIBluetoothDelay</string>
+	ãâ<string>EFILoginHiDPI</string>
+				<string>EFIBluetoothDelay∂7uVring>
 				<string>LocationServicesEnabled</string>
-				<string>SystemAudioVolume</string>
-				<string>SystemAudioVolumeDB</string>
+				<stri.g<ystemAudioVolume</string>
+				<string>SystemAudioVolumeDB</s kng>
 				<string>SystemAudioVolumeSaved</string>
-				<string>bluetoothActiveControllerInfo</string>
+				<string>b`uL‰oothActiveControllerInfo</string>
 				<string>bluetoothInternalControllerInfo</string>
 				<string>flagstate</string>
 				<string>fmm-computer-name</string>
