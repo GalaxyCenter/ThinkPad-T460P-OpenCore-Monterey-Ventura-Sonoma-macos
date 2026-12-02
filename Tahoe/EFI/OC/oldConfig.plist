@@ -1432,74 +1432,79 @@
                     <data></data>
                     <key>MaxKernel</key>
                     <string></string>
-                    <key>MinKerJgD8/key>
+                    <key>MinKernel</key>
                     <string></string>
-                °! <key>Replace</key>
-                    <data>McCwBrr5DAAA7uv∏èeata>
-                    <key>ReplaceMask</key>
-             Ñ      <data></data>
-                    <key>Skip</key>*         à          <integer>0</integer>
-                </dicu>
-       ¢        <dict>
-                    <key>Arch</key>
-          @ $®      <string>x86_64</string>
-                    <key>Base<;c%q>
-                    <string>_early_random</string>
-       @          <key>Comment</key>
-                    <string>SurPÌı{bv1 - PART 1 of 2 - Patch read_erandom (inlined in _eably_ran$Ô!)</string>
-                    <key>Count</key>
-                  <integer>1</integer>
-                    <key>Enabled</ke{<†                   <false/>
-                    <key>Fynd</kM;>                    <data>AHQjSIs=</data>
-                    :Oe=>Identifier</key>
-                    <string>kernel<Østring
-                    <key>Limit</key>
-                    <inteG!`>800</integer>
-                    <key>Mask</key>
-  " `®    1 ,      <data></data>
-                    <key>MaxKern%d<#key>I°                  <string>21.1.0</string>
-           ! †0     <a˜y>MinKernel</key>
-                    <string>20.4.0º/2tringä†A                  <key>Replace</key>
-               b  * <da6`.·OsjSIs=</data>
-                    <key>ReplaceMask<Øk$;>
-  $b"               <data></data>
-                    <key6SiIp</k·y6
-                    <integer>0</integer>
-           p‡†% </d C˛
-                <dict>
-                    <key>Arci4-key>
-‡%†"                <string>x86_64</string>
-            0•      <key>Base</key>
-                    <string>_register_and_lvit_prng</string>
-                    <key>Comment</key>
-     †%             <string>SurPlus v1 - PART 2 of 2 - Patch registeR_!nd_init_prng</string>
-                    <key>Count</key>
-    4†(             <integer>1</integer>
-                    <key>Enabhud</key>
-                    <false/>
-                    <kei.NËnd</key>
-                    <data>ukgBAAAx9g==</data>
-     $¢ E           <key>Identifier</key>
-                    <string6Împnel</string>
-                    <key>Limit</key>
-             2      <integer>256</integer>
-                    <key>Mask</j%`.
-                    <data></data>
-                    <key>M…˙Kernel</key>
-                    <string>21.1.0</string>
-    " c,            <key>MinKernel</key>
-                    <string:,n4.0</string>
                     <key>Replace</key>
-        c !        <data>ukgBAADrBQ==</data>
-                    <key>RezduceMask</key>
+                    <data>McCwBrr5DAAA7uv+</data>
+                    <key>ReplaceMask</key>
                     <data></data>
-               ¢    <key>Skip</key>
+                    <key>Skip</key>
                     <integer>0</integer>
-  ±            </dict>
+                </dict>
                 <dict>
-                 †"<key>Arch</key>
+                    <key>Arch</key>
                     <string>x86_64</string>
-  (                 <key>Base</key>
+                    <key>Base</key>
+                    <string>_early_random</string>
+                    <key>Comment</key>
+                    <string>SurPlus v1 - PART 1 of 2 - Patch read_erandom (inlined in _early_random)</string>
+                    <key>Count</key>
+                    <integer>1</integer>
+                    <key>Enabled</key>
+                    <false/>
+                    <key>Find</key>
+                    <data>AHQjSIs=</data>
+                    <key>Identifier</key>
+                    <string>kernel</string>
+                    <key>Limit</key>
+                    <integer>800</integer>
+                    <key>Mask</key>
+                    <data></data>
+                    <key>MaxKernel</key>
+                    <string>21.1.0</string>
+                    <key>MinKernel</key>
+                    <string>20.4.0</string>
+                    <key>Replace</key>
+                    <data>AOsjSIs=</data>
+                    <key>ReplaceMask</key>
+                    <data></data>
+                    <key>Skip</key>
+                    <integer>0</integer>
+                </dict>
+                <dict>
+                    <key>Arch</key>
+                    <string>x86_64</string>
+                    <key>Base</key>
+                    <string>_register_and_init_prng</string>
+                    <key>Comment</key>
+                    <string>SurPlus v1 - PART 2 of 2 - Patch register_and_init_prng</string>
+                    <key>Count</key>
+                    <integer>1</integer>
+                    <key>Enabled</key>
+                    <false/>
+                    <key>Find</key>
+                    <data>ukgBAAAx9g==</data>
+                    <key>Identifier</key>
+                    <string>kernel</string>
+                    <key>Limit</key>
+                    <integer>256</integer>
+                    <key>Mask</key>
+                    <data></data>
+                    <key>MaxKernel</key>
+                    <string>21.1.0</string>
+                    <key>MinKernel</key>
+                    <string>20.4.0</string>
+                    <key>Replace</key>
+                    <data>ukgBAADrBQ==</data>
+                    <key>ReplaceMask</key>
+                    <data></data>
+                    <key>Skip</key>
+                    <integer>0</integer>
+                </dict>
+                <dict>
+                    <key>Arch</key>
+                    <string>x86_64</string>
+                    <key>Base</key>
                     <string>__ZN8AppleRTC14updateChecksumEv</string>
                     <key>Comment</key>
                     <string>Disable RTC checksum update on poweroff</string>
@@ -1866,76 +1871,84 @@
                     <key>Arguments</key>
                     <string></string>
                     <key>Auxiliary</key>
-                    ºtpue/>
-@" a                <key>Comment</key>
-                    <striÆg?ÀeyTester.efi</string>
-                    <key>Enabled</key>ã1H                  <false/>
-                    <key>Flavour</kez?
+                    <true/>
+                    <key>Comment</key>
+                    <string>KeyTester.efi</string>
+                    <key>Enabled</key>
+                    <false/>
+                    <key>Flavour</key>
                     <string>Auto</string>
-                 `(,key>FullNvramAccess</key>
-                    <false/>     ` 4¢           <key>Name</key>
-                    <string>KeyTestıs.efi</string>
+                    <key>FullNvramAccess</key>
+                    <false/>
+                    <key>Name</key>
+                    <string>KeyTester.efi</string>
                     <key>Path</key>
-           " "      <string>KeyTester.efi</string>
-                    <keyﬁBKalPath</key>
+                    <string>KeyTester.efi</string>
+                    <key>RealPath</key>
                     <false/>
-                   0tkey>TextMode</key>
-                    <false/>
-             #®|/dict>
-                <dict>
-                    <key>Argume*t‚</key>
-                    <string></string>
-        `      &0(  <key>Auxiliary</key>
-                    <true/>
-          (∞`       <key>Comment</key>
-                    <string>MmapDump.ıvi8/string>
-                    <key>Enabled</key>
-             a(     <false/>
-                    <key>Flavour</key>
-         a$0        <string>Auto</string>
-                    <key<FullNQˆcmAccess</key>
-                    <false/>
-           $(     4 8oey>Name</key>
-                    <string>MmapDump.e.m</strino;                    <key>Path</key>
-                0 b1<str8f'>MmapDump.efi</string>
-                    <key>RealPAt`Ω/key>ä%2                  <false/>
-                    <key>‰xpMode|∑IÂy>
-                    <false/>
-                </dikt<J    A h"        <dict>
-                    <key>Arguments</kLq<    `	8§            <string></string>
-                    <key>¡uxiliasy</key>
-                    <true/>
-                 "°"(key>omment</key>
-                    <string>OpenControl.efi<oString>
-                    <key>Enabled</key>
-                 #  <false/>
-                    <key>Flavour</key>
-             `      <string>Auto</string>
-                    <key>FullNvramAckess</key>
-                    <false/>
-                    <keY;jame</key>
-                    <string>OpenControl.efi</strinÁ>
-h                   <key>Path</key>
-                    <strilc>_penControl.efi</string>
-                    <key>RealPath</kex>                    <false/>
-                    <key>TextMo$e<£key>
+                    <key>TextMode</key>
                     <false/>
                 </dict>
-  b  `          <dict>
+                <dict>
                     <key>Arguments</key>
-  !Ä†%              <string></string>
-                    <key>Auxihiary</key>
+                    <string></string>
+                    <key>Auxiliary</key>
                     <true/>
-                    <key_#/mment</key>
-                    <string>OpenShell.efi</strinw	°                   <key>Enabled</key>
-                    <feËqe/>
-                    <key>Flavour</key>
-                  b <rtring>Auto</string>
-                    <key>FullNvramAccessÙØ3ty>
+                    <key>Comment</key>
+                    <string>MmapDump.efi</string>
+                    <key>Enabled</key>
                     <false/>
-                    <key>Namd5'oey>
+                    <key>Flavour</key>
+                    <string>Auto</string>
+                    <key>FullNvramAccess</key>
+                    <false/>
+                    <key>Name</key>
+                    <string>MmapDump.efi</string>
+                    <key>Path</key>
+                    <string>MmapDump.efi</string>
+                    <key>RealPath</key>
+                    <false/>
+                    <key>TextMode</key>
+                    <false/>
+                </dict>
+                <dict>
+                    <key>Arguments</key>
+                    <string></string>
+                    <key>Auxiliary</key>
+                    <true/>
+                    <key>Comment</key>
+                    <string>OpenControl.efi</string>
+                    <key>Enabled</key>
+                    <false/>
+                    <key>Flavour</key>
+                    <string>Auto</string>
+                    <key>FullNvramAccess</key>
+                    <false/>
+                    <key>Name</key>
+                    <string>OpenControl.efi</string>
+                    <key>Path</key>
+                    <string>OpenControl.efi</string>
+                    <key>RealPath</key>
+                    <false/>
+                    <key>TextMode</key>
+                    <false/>
+                </dict>
+                <dict>
+                    <key>Arguments</key>
+                    <string></string>
+                    <key>Auxiliary</key>
+                    <true/>
+                    <key>Comment</key>
                     <string>OpenShell.efi</string>
-       ™            <key>Path</key>
+                    <key>Enabled</key>
+                    <false/>
+                    <key>Flavour</key>
+                    <string>Auto</string>
+                    <key>FullNvramAccess</key>
+                    <false/>
+                    <key>Name</key>
+                    <string>OpenShell.efi</string>
+                    <key>Path</key>
                     <string>OpenShell.efi</string>
                     <key>RealPath</key>
                     <false/>
@@ -2079,7 +2092,7 @@ h                   <key>Path</key>
                     <key>csr-active-config</key>
                     <data>AAAAAA==</data>
                     <key>prev-lang:kbd</key>
-                    <string>zh-Hans:252</string>
+                    <string>ru-RU:252</string>
                     <key>run-efi-updater</key>
                     <string>No</string>
                 </dict>
@@ -2325,29 +2338,33 @@ h                   <key>Path</key>
                 <key>ConsoleFont</key>
                 <string></string>
                 <key>ConsoleMode</key>
-                <stringøt$3tring>
-                <key>DirectGopRendering</key>       (c %     <false/>
+                <string></string>
+                <key>DirectGopRendering</key>
+                <false/>
                 <key>ForceResolution</key>
-   9$`ê         <false/>
+                <false/>
                 <key>GopBurstMode</key>
-  3 e           <false/>
-                <key>GopPassThrougH5'key> π2`             <string>Disabled</string>
-             &Ä*<key>IglÔreTextInGraphics</key>
                 <false/>
-     ` 2    "† <key>InitialMode</key>
-                <string>Auto</stving>               <key>ProvideConsoleGop</key>
-          4    <t∞dˇ>
-                <key>ReconnectGraphicsOnConnect</kay>
-    +—3&        <false/>
-                <key>ReconnectOnRescL!nge</Cey>
+                <key>GopPassThrough</key>
+                <string>Disabled</string>
+                <key>IgnoreTextInGraphics</key>
                 <false/>
-                <key>ReplaCexAbWithSpace</key>
+                <key>InitialMode</key>
+                <string>Auto</string>
+                <key>ProvideConsoleGop</key>
+                <true/>
+                <key>ReconnectGraphicsOnConnect</key>
                 <false/>
-                <k/pºResoludion</key>
+                <key>ReconnectOnResChange</key>
+                <false/>
+                <key>ReplaceTabWithSpace</key>
+                <false/>
+                <key>Resolution</key>
                 <string>Max</string>
-        `"      <key>SanitiseClearScreen</key>
-                <false/>                <key>TextRenderer</key>
-                <string>RualtinGraphics</string>
+                <key>SanitiseClearScreen</key>
+                <false/>
+                <key>TextRenderer</key>
+                <string>BuiltinGraphics</string>
                 <key>UIScale</key>
                 <integer>0</integer>
                 <key>UgaPassThrough</key>
