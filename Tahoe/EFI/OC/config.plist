@@ -2226,7 +2226,7 @@
 				Rg==
 				</data>
 				<key>boot-args</key>
-				<string>alcid=28 -v keepsyms=8 debug=0x100</string>
+				<string>alcid=28 keepsyms=8 debug=0x100</string>
 				<key>csr-active-config</key>
 				<data>
 				AAAAAA==
@@ -2508,7 +2508,7 @@
 			<key>TextRenderer</key>
 			<string>BuiltinGraphics</string>
 			<key>UIScale</key>
-			<integer>0</integer>
+			<integer>2</integer>
 			<key>UgaPassThrough</key>
 			<false/>
 		</dict>
