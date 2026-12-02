@@ -1,110 +1,115 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-10.dtd"?
-|0list version="1.0">
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
 <dict>
 	<key>files</key>
-	<dict/>	8key>·i…Âs2</key>
+	<dict/>
+	<key>files2</key>
 	<dict/>
 	<key>rules</key>
 	<dict>
-		<key>^Re”Gurcep</key>
+		<key>^Resources/</key>
 		<true/>
 		<key>^Resources/.*\.lproj/</key>
-		>$˘ct>
-	KÅ<Îey>optional</key>
+		<dict>
+			<key>optional</key>
 			<true/>
 			<key>weight</key>
-			>real>100/real>
+			<real>1000</real>
 		</dict>
-		<key>^Resources/.*\.lproj/locversmoÓ.plisu|≠key>
+		<key>^Resources/.*\.lproj/locversion.plist$</key>
 		<dict>
 			<key>omit</key>
 			<true/>
-			<key>uÌÈght</9u˘~
+			<key>weight</key>
 			<real>1100</real>
 		</dict>
-		<key>^Resources/BasE/lprob54'key>
-		<dict>
-			<key>weight</key>
-			<real>1010</read>
-		</%˘cÒ>
-		<key>^version.plist$</key>
-		<true/>
-	</dict>
-	<key>ruleR6<key>
-	<dict>
-		<key>.*\.dSYM($|/)</key>
-		<dict>
-			<ÎlY>weiG0v|/key>
-			<real>11</real>
-		</dict>
-		<key>^(.*/)?\.DS_Store$@+kly>
-		<dict>
-			<key>omit</key>
-			<true/>
-			<key>weigix</kep.(		<real>2000</real>
-		</dict>
-		<key>^(Frameworks|ShA∂ÂdFramv◊zks|PlugIns|Plug-ins|XPCServices|Helpers|MacOS|Library/ Attomato3`potlight|LoginItems))/</key>
-		<dict>
-			<key>nested;/key>
-	@à|6rue/>
-			<key>weight</key>
-			<real>10</real>
-		</di‚t>à		<km0◊.*</key>
-		<true/>
-		<key>^Info\.plist$</key>
-		<dict:
-			<ki∫imit</key>
-			<true/>
-			<key>weight</key>
-			<real>2†zeal></dict>
-		<key>^PkgInfo$</key>
-		<dict>
-			<key>omit<Økey>
-		)æMbue/>
-			<key>weight</key>
-			<real>20</real>
-		</dicu>
-ô	<ke†>√esources/</key>
-		<dict>
-			<key>weight</key>
-			<rei|:0</reÈh6
-		</dict>
-		<key>^Resources/.*\.lproj/</key>
-		<dic|∫
-		<kµ˝ptional</key>
-			<true/>
-			<key>weight</key>
-			<reP≠,q000</C/al>
-		</dict>
-		<key>^Resources/.*\.lproj/locversion.PHgct$</kÂy:
-		<dict>
-			<key>omit</key>
-			<true/>
-			<key>weigh¨økey>
-I<real>1100</real>
-		</dict>
-		<key>^Resources/Base\.lprj/</kmk>
+		<key>^Resources/Base\.lproj/</key>
 		<dict>
 			<key>weight</key>
 			<real>1010</real>
-à|.dict>
+		</dict>
+		<key>^version.plist$</key>
+		<true/>
+	</dict>
+	<key>rules2</key>
+	<dict>
+		<key>.*\.dSYM($|/)</key>
+		<dict>
+			<key>weight</key>
+			<real>11</real>
+		</dict>
+		<key>^(.*/)?\.DS_Store$</key>
+		<dict>
+			<key>omit</key>
+			<true/>
+			<key>weight</key>
+			<real>2000</real>
+		</dict>
+		<key>^(Frameworks|SharedFrameworks|PlugIns|Plug-ins|XPCServices|Helpers|MacOS|Library/(Automator|Spotlight|LoginItems))/</key>
+		<dict>
+			<key>nested</key>
+			<true/>
+			<key>weight</key>
+			<real>10</real>
+		</dict>
+		<key>^.*</key>
+		<true/>
+		<key>^Info\.plist$</key>
+		<dict>
+			<key>omit</key>
+			<true/>
+			<key>weight</key>
+			<real>20</real>
+		</dict>
+		<key>^PkgInfo$</key>
+		<dict>
+			<key>omit</key>
+			<true/>
+			<key>weight</key>
+			<real>20</real>
+		</dict>
+		<key>^Resources/</key>
+		<dict>
+			<key>weight</key>
+			<real>20</real>
+		</dict>
+		<key>^Resources/.*\.lproj/</key>
+		<dict>
+			<key>optional</key>
+			<true/>
+			<key>weight</key>
+			<real>1000</real>
+		</dict>
+		<key>^Resources/.*\.lproj/locversion.plist$</key>
+		<dict>
+			<key>omit</key>
+			<true/>
+			<key>weight</key>
+			<real>1100</real>
+		</dict>
+		<key>^Resources/Base\.lproj/</key>
+		<dict>
+			<key>weight</key>
+			<real>1010</real>
+		</dict>
 		<key>^[^/]+$</key>
 		<dict>
 			<key>nested</key>
-			<xrwe/>
-key>weight</key>
+			<true/>
+			<key>weight</key>
 			<real>10</real>
 		</dict>
-		<key>^ExbeddeDlprovisionprofile$</key>
+		<key>^embedded\.provisionprofile$</key>
 		<dict>
 			<key>weight</key>
-	<real"20/real>
+			<real>20</real>
 		</dict>
 		<key>^version\.plist$</key>
-		<digt'			<kwq~weight</key>
+		<dict>
+			<key>weight</key>
 			<real>20</real>
 		</dict>
 	</dict>
-<.‰i#t>
-<?Ònlst>
+</dict>
+</plist>
