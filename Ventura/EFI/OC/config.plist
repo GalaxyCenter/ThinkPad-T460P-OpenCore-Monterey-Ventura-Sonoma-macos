@@ -489,6 +489,8 @@
 			</dict>
 			<key>PciRoot(0x0)/Pci(0x2,0x0)</key>
 			<dict>
+				<key>@0,display-dual-link</key>
+				<integer>1</integer>
 				<key>AAPL,GfxYTile</key>
 				<data>
 				AQAAAA==
@@ -513,11 +515,23 @@
 				<data>
 				AQAAAA==
 				</data>
+				<key>force-online</key>
+				<data>
+				AQAAAA==
+				</data>
 				<key>framebuffer-con1-enable</key>
 				<data>
 				AQAAAA==
 				</data>
 				<key>framebuffer-con1-type</key>
+				<data>
+				AAgAAA==
+				</data>
+				<key>framebuffer-con2-enable</key>
+				<data>
+				AQAAAA==
+				</data>
+				<key>framebuffer-con2-type</key>
 				<data>
 				AAgAAA==
 				</data>
@@ -529,9 +543,21 @@
 				<data>
 				AQAAAA==
 				</data>
+				<key>framebuffer-pipecount</key>
+				<data>
+				AwAAAA==
+				</data>
+				<key>framebuffer-portcount</key>
+				<data>
+				AwAAAA==
+				</data>
 				<key>framebuffer-stolenmem</key>
 				<data>
 				AAAwAQ==
+				</data>
+				<key>framebuffer-unifiedmem</key>
+				<data>
+				AAAAgA==
 				</data>
 				<key>hda-gfx</key>
 				<string>onboard-1</string>
@@ -719,6 +745,22 @@
 				<false/>
 				<key>ExecutablePath</key>
 				<string>Contents/MacOS/USBInjectAll</string>
+				<key>MaxKernel</key>
+				<string></string>
+				<key>MinKernel</key>
+				<string></string>
+				<key>PlistPath</key>
+				<string>Contents/Info.plist</string>
+			</dict>
+			<dict>
+				<key>BundlePath</key>
+				<string>AppleBacklightSmoother.kext</string>
+				<key>Comment</key>
+				<string>V1.0.2 | Smooth backlight transition</string>
+				<key>Enabled</key>
+				<true/>
+				<key>ExecutablePath</key>
+				<string>Contents/MacOS/AppleBacklightSmoother</string>
 				<key>MaxKernel</key>
 				<string></string>
 				<key>MinKernel</key>
@@ -1809,7 +1851,7 @@
 				Rg==
 				</data>
 				<key>boot-args</key>
-				<string>alcid=28 watchdog=0 agdpmod=vit9696 igfxagdc=0 -wegnoegpu lilucpu=9 -disablegfxfirmware -igfxblt</string>
+				<string>alcid=28 -wegnoegpu lilucpu=9 keepsyms=1</string>
 				<key>csr-active-config</key>
 				<data>
 				/w8AAA==
