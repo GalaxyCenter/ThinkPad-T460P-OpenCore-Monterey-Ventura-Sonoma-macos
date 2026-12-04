@@ -1549,7 +1549,7 @@
 			<key>SetApfsTrimTimeout</key>
 			<integer>-1</integer>
 			<key>ThirdPartyDrives</key>
-			<false/>
+			<true/>
 			<key>XhciPortLimit</key>
 			<false/>
 		</dict>
@@ -1809,7 +1809,7 @@
 				Rg==
 				</data>
 				<key>boot-args</key>
-				<string>alcid=28 watchdog=0 igfxonln=1 agdpmod=vit9696 igfxagdc=0 -wegnoegpu lilucpu=9 igfxsklaskbl -disablegfxfirmware</string>
+				<string>alcid=28 watchdog=0 agdpmod=vit9696 igfxagdc=0 -wegnoegpu lilucpu=9 -disablegfxfirmware -igfxblt</string>
 				<key>csr-active-config</key>
 				<data>
 				/w8AAA==
