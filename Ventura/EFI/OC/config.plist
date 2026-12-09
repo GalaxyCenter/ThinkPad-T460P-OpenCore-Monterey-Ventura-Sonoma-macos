@@ -578,7 +578,7 @@
 				<key>BundlePath</key>
 				<string>Lilu.kext</string>
 				<key>Comment</key>
-				<string>V1.6.5</string>
+				<string>V1.7.2</string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
@@ -753,6 +753,8 @@
 				<string>Contents/Info.plist</string>
 			</dict>
 			<dict>
+				<key>Arch</key>
+				<string>Any</string>
 				<key>BundlePath</key>
 				<string>AppleBacklightSmoother.kext</string>
 				<key>Comment</key>
@@ -774,7 +776,7 @@
 				<key>BundlePath</key>
 				<string>WhateverGreen.kext</string>
 				<key>Comment</key>
-				<string>V1.6.4</string>
+				<string>V1.7.1</string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
@@ -1851,7 +1853,7 @@
 				Rg==
 				</data>
 				<key>boot-args</key>
-				<string>alcid=28 -wegnoegpu lilucpu=9 keepsyms=1</string>
+				<string>alcid=28 -wegnoegpu lilucpu=9 keepsyms=1 -igfxblt forceRenderStandby=0</string>
 				<key>csr-active-config</key>
 				<data>
 				/w8AAA==
